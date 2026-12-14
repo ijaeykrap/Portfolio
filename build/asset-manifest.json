@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/static/css/main.e64c9669.css",
+    "main.js": "/static/js/main.a0755355.js",
+    "static/media/Velvelyne-Regular.ttf": "/static/media/Velvelyne-Regular.1126095cd077b7a5bf93.ttf",
+    "static/media/logo-arrow.svg": "/static/media/logo-arrow.519c74bb0cb0ef0cfc24.svg",
+    "static/media/logo-arrow-2.svg": "/static/media/logo-arrow-2.a5d5a848e9496d82561c.svg",
+    "index.html": "/index.html",
+    "main.e64c9669.css.map": "/static/css/main.e64c9669.css.map",
+    "main.a0755355.js.map": "/static/js/main.a0755355.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e64c9669.css",
+    "static/js/main.a0755355.js"
+  ]
+}
